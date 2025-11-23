@@ -1,0 +1,32 @@
+{
+  "data": {
+    "profile": {
+      "full_name": "Jane Doe",
+      "headline": "Senior Data Scientist | AI & ML Enthusiast",
+      "about": "I turn messy data into useful products. I love machine learning, mentoring juniors, and building AI tools.",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "NLP",
+        "Data Visualization"
+      ],
+      "experience": [
+        {
+          "title": "Senior Data Scientist",
+          "company": "TechCorp",
+          "summary": "Leading customer churn prediction and recommendation systems."
+        },
+        {
+          "title": "Data Scientist",
+          "company": "Analytics Co.",
+          "summary": "Built dashboards and sales forecasting models."
+        }
+      ],
+      "interests": [
+        "Teaching",
+        "AI ethics",
+        "Open-source projects"
+      ]
+    }
+  }
+}
